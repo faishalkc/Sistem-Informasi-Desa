@@ -1,0 +1,25 @@
+RewriteEngine On
+
+# Base URL setup (uncomment the next line if needed)
+RewriteBase /
+
+# Exclude specific folders from rewrite rules
+RewriteCond %{REQUEST_URI} !^/admin/
+
+# Redirect requests for .php files to their non-.php equivalents
+RewriteCond %{THE_REQUEST} \s/([^.]+)\.php[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# Redirect requests for .html files to their non-.html equivalents
+RewriteCond %{THE_REQUEST} \s/([^.]+)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# Internally rewrite non-.php URLs to .php files
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+# Internally rewrite non-.html URLs to .html files
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^([^\.]+)$ $1.html [NC,L]

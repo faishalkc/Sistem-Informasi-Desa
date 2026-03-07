@@ -1,0 +1,358 @@
+.top-area {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 30px;
+    row-gap: 10px;
+}
+
+.top-title {
+    font-weight: bold;
+    color: rgb(0, 136, 204);
+    flex: 2;
+    font-size: 1.8em;
+    text-align: left;
+    letter-spacing: normal;
+    line-height: 24px;
+}
+
+.search-bar-container {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+}
+
+.search-bar-container form {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+}
+
+.search-bar {
+    flex: 1;
+    height: auto;
+    padding-left: 10px;
+    font-size: 16px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192);
+    border-radius: 4px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.search-button {
+    height: 40px;
+    width: 66px;
+
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192);
+    margin-left: -1px;
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border-radius: 4px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.content-area {
+    display: flex;
+    flex-direction: row;
+    row-gap: 20px;
+}
+
+.left-section {
+    flex: 2;
+    max-width: 75%;
+    margin-right: 30px;
+}
+
+.title-news a {
+    color: rgb(0, 136, 204);
+    
+}
+
+.title-news a {
+    text-decoration: none;
+}
+
+.news {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 15px;
+}
+.news .pic-container{
+    position: relative;
+    flex:1;
+}
+.news .date-overlay{
+    position: absolute;
+    background-color: rgb(0, 136, 204);
+    color: white;
+    padding: 3px 5px;
+    white-space: nowrap;
+    left: 0px;
+    top: 0px;
+    opacity: 0.8;
+}
+.description-container {
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+    margin-left: 10px;
+}
+
+.description {
+    color: gray;
+}
+
+.post-information {
+    color: #31708f;
+    display: flex;
+    flex-direction: row;
+    white-space: nowrap;
+    column-gap: 5px;
+    margin-bottom: 10px;
+    font-size: 0.8em;
+}
+
+.date,
+.tag,
+.person {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+}
+
+.selanjutnya-button {
+    background-color: rgb(0, 136, 204);
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 2px;
+    padding: 2.5px 6px;
+}
+
+.selanjutnya-button-inside {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    column-gap: 2px;
+}
+
+.right-section {
+    flex: 1;
+}
+
+.category-section {
+    margin-bottom: 30px;
+}
+
+.category-sub {
+    border-bottom-width: 1px;
+    border-bottom-color: gray;
+    border-bottom-style: solid;
+    padding: 5px 10px;
+}
+
+.category-section .title-section {
+    font-weight: bold;
+}
+
+.category-section .category-container {
+    color: gray;
+}
+
+.category-sub a {
+    color: gray;
+    text-decoration: none;
+}
+
+.category-sub a:hover {
+    color: rgb(0, 136, 204);
+}
+
+.last-news-section .title-section {
+    padding: 7.5px 10px;
+    width: min-content;
+    white-space: nowrap;
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: rgba(128,128,128,0.5);
+    border-top-color: rgb(0, 136, 204);
+    border-top-width: 4px;
+    border-style: solid;
+    border-bottom: none;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    font-weight: bold
+}
+
+.last-news-section .title-section-outside {
+    flex: 1;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(128,128,128,0.5);
+    border-bottom-style: solid;
+}
+
+.last-news-container {
+    border-radius: 4px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-color: rgba(128,128,128,0.5);
+    border-width: 1px;
+    border-style: solid;
+    border-top: none;
+    box-shadow:0 1px 5px 0 rgba(0, 0, 0, 0.04);
+    
+    padding: 2px;
+    
+
+
+}
+.last-news-container::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px; /* Adjust based on the shadow size */
+    background-color: white; /* Same as the element's background color */
+}
+
+.last-news {
+    display: flex;
+    flex-direction: row;
+    padding: 10px 5px;
+    margin: 10px 5px;
+    border-bottom-style: solid;
+    border-bottom-color: rgba(128,128,128,0.5);
+    border-bottom-width: 1pt;
+}
+.last-news:last-child{
+    border-bottom-style: none;
+}
+
+.last-news .description {
+    flex: 1;
+    color: rgb(0, 136, 204)
+}
+
+.last-news .description .date {
+    color: gray;
+    margin-bottom: 5px;
+    
+}
+
+.last-news .description a {
+    color: rgb(0, 136, 204);
+    text-decoration: none;
+}
+
+.last-news .description a:hover {
+    color: rgba(0,0,0,0.8);
+}
+
+.pic-last-news {
+    margin-right: 10px;
+}
+
+.pic-last-news img {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px
+}
+
+.active>.page-link, .page-link.active {
+    background-color: rgb(0, 136, 204);
+    border-color: rgb(0, 136, 204);
+}
+
+.page-link {
+    color: rgb(0, 136, 204);
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+    .top-area {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .content-area {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .news {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .left-section {
+        max-width: 100%;
+        margin-right: 15px;
+    }
+}
+
+@media (min-width: 901px) and (max-width: 992px) {
+    .news .pic {
+        max-width: 80px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .top-area {
+        display: flex;
+        flex-direction: column;
+        align-items: normal;
+    }
+
+    .content-area {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .news {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .news .pic {
+        max-width: 150px;
+    }
+
+    .left-section {
+        max-width: 100%;
+        margin-right: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .top-area {
+        display: flex;
+        flex-direction: column;
+        align-items: normal;
+    }
+
+    .content-area {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .news {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .left-section {
+        max-width: 100%;
+        margin-right: 0;
+    }
+}

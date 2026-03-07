@@ -1,0 +1,30 @@
+.active>.page-link, .page-link.active {
+    background-color: rgb(0, 136, 204);
+    border-color: rgb(0, 136, 204);
+}
+
+.page-link {
+    color: rgb(0, 136, 204);
+}
+
+.card {
+    height: 100%; /* Atur tinggi card */
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body {
+    flex-grow: 1; /* Memastikan konten card-body memanjang sesuai isi */
+    overflow: hidden; /* Mengatur overflow jika konten terlalu panjang */
+}
+
+.card-img-top {
+    height: 250px; /* Sesuaikan tinggi gambar sesuai kebutuhan */
+    object-fit: cover; /* Memastikan gambar terisi penuh dalam area yang ditentukan */
+}
+
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 150px; /* Tinggi gambar untuk layar mobile */
+    }
+}
