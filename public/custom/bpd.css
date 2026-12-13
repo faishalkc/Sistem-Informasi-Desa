@@ -1,0 +1,15 @@
+.card {
+    height: 100%; /* Atur tinggi card */
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body {
+    flex-grow: 1; /* Memastikan konten card-body memanjang sesuai isi */
+    overflow: hidden; /* Mengatur overflow jika konten terlalu panjang */
+}
+
+.card-img-top {
+    height: 250px; /* Sesuaikan tinggi gambar sesuai kebutuhan */
+    object-fit: cover; /* Memastikan gambar terisi penuh dalam area yang ditentukan */
+}

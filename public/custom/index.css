@@ -1,0 +1,236 @@
+.main-middle .left-part {
+  margin-right: 20px;
+}
+
+.main-middle .left-part .news .news-title {
+  color: #0088CC;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.main-middle .left-part .news .news-pic {
+  position: relative;
+  overflow: hidden;
+  max-height: 170px;
+  padding: 10px 30px;
+  flex: 1;
+}
+
+.main-middle .left-part .news .news-picture {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.main-middle .left-part .news .date-overlay {
+  position: absolute;
+  background-color: rgb(0, 136, 204);
+  color: white;
+  padding: 3px 5px;
+  white-space: nowrap;
+  left: 30px;
+  top: 10px;
+  opacity: 0.8;
+}
+
+.news-description {
+  flex: 2;
+}
+
+.news-title a {
+  color: #0088CC;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.news-title a {
+  text-decoration: none;
+}
+
+.news-inside {
+  color: gray;
+}
+
+.news-inside .continue {
+  color: #0088CC;
+  cursor: pointer;
+}
+
+.main-middle .right-part {
+  flex-direction: column;
+}
+
+.announcement {
+  font-weight: bold;
+  background-color: #0088CC;
+  color: white;
+  border-radius: 5px;
+  margin: 10px 15px;
+  padding: 10px 15px;
+}
+
+.announcement a {
+  color: white;
+  text-decoration: none;
+}
+
+.announcement a:hover {
+  text-decoration: underline;
+}
+
+.agenda-kegiatan .description {
+  display: flex;
+  flex-direction: column;
+}
+
+.agenda-kegiatan .agenda-title {
+  color: #0088CC
+}
+
+.agenda-kegiatan .agenda-title a {
+  color: #0088CC;
+  text-decoration: none;
+}
+
+.agenda-kegiatan .agenda-title a:hover {
+  color: gray;
+}
+
+.agenda-kegiatan .location {
+  color: gray;
+}
+
+.agenda-kegiatan-container {
+  margin-left: 20px;
+}
+
+.agenda-kegiatan {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  margin-bottom: 20px;
+}
+
+.agenda-kegiatan .date {
+  display: flex;
+  flex-direction: column;
+  background-color: #0088CC;
+  color: white;
+  align-items: center;
+  padding: 5px 10px;
+  width: 80%;
+  font-weight: bold;
+  text-align: center;
+}
+
+.agenda-kegiatan .date .date-1 {
+  white-space: nowrap;
+}
+
+.main-middle .title-container,
+.main-bottom .title-container {
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #0088CC;
+  margin-bottom: 2px;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-bottom: 20px;
+  color: #0088CC;
+  font-size: 1.4em;
+  font-weight: 400;
+  position: relative;
+}
+
+.main-middle .title,
+.main-bottom .title {
+  cursor: pointer;
+  width: min-content;
+  white-space: nowrap;
+  padding-bottom: 5px;
+}
+
+.main-middle .title a,
+.main-bottom .title a {
+  color: #0088CC;
+  text-decoration: none;
+}
+
+.galery-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 2px;
+  row-gap: 10px;
+}
+
+.galery {
+  position: relative
+}
+
+.galery-show {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-height: 250px;
+}
+
+.galery-description {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgb(0, 136, 204);
+  color: white;
+  padding: 4px 10px;
+  opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+  .main-middle .left-part {
+    margin-right: 0px;
+}
+  .main-middle .left-part .news .news-pic {
+    padding: 0;
+  }
+  .main-middle .left-part .news .date-overlay {
+    left: 0px;
+    top: 0px;
+  }
+}
+
+.gender-part{
+  background-color: black;
+  color:white;
+  padding: 20px 0 25px 0;
+  font-size: 2em;
+  opacity: 0.8;
+  
+}
+.gender-title{
+  text-align: center;
+  margin-bottom: 10px;
+  cursor:pointer;
+}
+.gender-title a{
+  background-color: black;
+  color:white;
+  text-decoration: none;
+}
+.gender{
+  font-size: 0.5em;
+}
+.gender-container{
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  
+}
+.each-gender-container{
+  flex:1;
+  text-align: center;
+}
+.content-statistik-pengunjung .table-light td{
+  color:gray;
+}
+.content-statistik-pengunjung .table-secondary td{
+  color:black;
+}

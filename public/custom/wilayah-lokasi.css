@@ -1,0 +1,38 @@
+.Wilayah-Container,
+.Kantor-Desa-Container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around; /* Menyusun elemen secara merata */
+  margin-bottom: 30px; /* Jarak antara container */
+}
+
+.Wilayah-Map-Container iframe,
+.Kantor-Desa-Map-Container iframe {
+  max-width: 98%;
+  width: 98%;
+  height: 500px; /* Tinggi yang lebih disesuaikan */
+  border: 1px solid #ddd; /* Garis tepi untuk memisahkan peta dari deskripsi */
+}
+
+.Wilayah-Description td,
+.Kantor-Desa-Description td {
+  color: #666; /* Warna teks yang lebih halus */
+  font-size: 0.95em; /* Ukuran teks yang sedikit lebih besar */
+  padding: 8px; /* Ruang dalam untuk sel tabel */
+}
+
+@media (max-width: 600px) {
+  .Wilayah-Container,
+  .Kantor-Desa-Container {
+    flex-direction: column;
+    align-items: stretch; /* Mengembangkan elemen dalam satu kolom */
+  }
+
+  .Wilayah-Map-Container iframe,
+  .Kantor-Desa-Map-Container iframe {
+    max-width: 100%;
+    width: 100%;
+    height: 300px;
+}
+}

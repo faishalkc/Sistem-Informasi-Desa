@@ -1,0 +1,79 @@
+body {
+    background: url('background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.panel {
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border: none;
+}
+
+.panel-heading {
+    background-color: #0088cc !important;
+    color: #fff !important;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    padding: 20px;
+}
+
+.panel-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.panel-body {
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.9);
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.form-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-control {
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: #0088cc;
+    border-color: #0088cc;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.btn-primary:hover {
+    background-color: #005f99;
+    border-color: #005f99;
+}
+
+.alert {
+    margin-top: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .panel {
+        margin: 20px;
+    }
+}
