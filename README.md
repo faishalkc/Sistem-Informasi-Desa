@@ -1,8 +1,8 @@
-# Sistem Informasi Desa Punggur Kecil (Laravel 12)
+# Sistem Informasi Desa Punggur Kecil
 
 Sistem Informasi Desa Punggur Kecil adalah aplikasi web resmi pemerintahan desa untuk menyampaikan berita, pengumuman, agenda kegiatan, profil desa, statistik penduduk, struktur pemerintahan, galeri kegiatan, jadwal sholat, serta dokumen publik — dilengkapi dashboard admin untuk pengelolaan seluruh konten.
 
-Aplikasi ini merupakan hasil rewrite arsitektur penuh dari aplikasi PHP native (`legacy-source/`) ke **Laravel 12**.
+Aplikasi ini merupakan hasil rewrite arsitektur penuh dari aplikasi PHP native ke **Laravel 12**.
 
 ---
 
